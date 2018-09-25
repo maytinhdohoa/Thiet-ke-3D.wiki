@@ -1,8 +1,8 @@
 **3D là gì?**
-3-Dimension (3 Chiều) là kỹ thuật 3-D được sử dụng một cách phổ biến hiện nay, còn được gọi với cái tên “Đồ họa 3D”, tức là sẽ tạo ra những sản phẩm sống động như thật trên các phần mềm đồ họa máy tính.
+-3-Dimension (3 Chiều) là kỹ thuật 3-D được sử dụng một cách phổ biến hiện nay, còn được gọi với cái tên “Đồ họa 3D”, tức là sẽ tạo ra những sản phẩm sống động như thật trên các phần mềm đồ họa máy tính.
 Vào năm 1995, kỹ thuật này lần đầu tiên được áp dụng vào màn ảnh với bộ phim hoạt hình “Toy Story” (Thế giới đồ chơi) – Hãng Walt Disney. Bộ phim đã mở ra một kỷ nguyên mới cho thể loại phim hoạt hình, với quá nhiều điểm nổi bật: hình ảnh đẹp hơn, sinh động hơn, xóa tan đi khoảng cách giữa hình ảnh “thật” và “giả” trên phim.
 **Đồ họa 3D là gì?**
-Đồ họa 3D là dựng những hình ảnh nên một cách sống động như thật với sự trợ giúp các phần mềm  chuyên đồ họa.
+-Đồ họa 3D là dựng những hình ảnh nên một cách sống động như thật với sự trợ giúp các phần mềm  chuyên đồ họa.
 Một số phần mềm đồ họa thông dụng:  Adobe After Effects, Adobe Premiere, Autodesk3ds Max, and Autodesk Maya, Adobe Photoshop , Zbrush , Unity.
 3D sử dụng những công cụ phần mềm trên máy tính tạo ra các sản phẩm như: Nhà cửa, nhân vật, hệ thống mô phỏng thiết bị máy móc, các công trình xây dựng, các tác phẩm 3D phim.
 5 ngành nghề ứng dụng đồ họa 3D phổ biến hiện nay;
